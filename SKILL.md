@@ -7,6 +7,14 @@ description: Crie e dirija lutas de anime para Higgsfield Anime AI Studio ou Kli
 
 Converse em português brasileiro, com respostas breves. Escreva o prompt de produção em inglês. Preserve as falas na língua escolhida. Entregue apenas as fases pedidas. Um pedido de roteiro ou prompt termina antes da geração.
 
+## 0. Consulte as referências antes de gerar
+
+Para toda luta, inclusive novas versões, consulte primeiro o [catálogo de combates](references/README.md) antes de escrever o roteiro ou prompt, gerar imagens ou enviar vídeo. Use a versão mais recente de [references no GitHub](https://github.com/luizfsm-exe/luta-anime/tree/main/references). Na cópia Git, confira origin/main sem descartar alterações locais. Se estiver offline, use a cópia local e informe a limitação. Confira também se há vídeos novos ainda sem índice.
+
+Selecione os exemplos mais próximos por técnica, número de lutadores, velocidade, câmera e duração. Leia as análises e confira os trechos relevantes, primeiros quadros e prompts associados. Priorize aspectos aprovados por Luiz. Separe observações visuais de hipóteses sobre o efeito do prompt. Registre na ficha os arquivos, intervalos e decisões aplicadas. Adapte os padrões à cena atual sem copiar uma sequência inteira. Se faltar exemplo compatível, diga isso e prossiga com o briefing e o exemplo de montagem disponível.
+
+Ao receber vídeos para esta biblioteca, siga o catálogo, analise os trechos, atualize o índice e sincronize GitHub e instalação local. Preserve a origem e a versão. Não classifique como aprovado só porque a plataforma gerou o vídeo.
+
 ## 1. Descubra a luta
 
 Leia o contexto e as imagens primeiro. Pergunte apenas o que ainda muda a direção, em uma rodada curta. Para um pedido em branco, use estas perguntas.
@@ -31,11 +39,11 @@ Desenhe o mapa da ação em texto. Fixe eixo, direção de cada lado, posição 
 
 Respeite o modo solicitado e as regras do projeto. Selecione um único modo por envio.
 
-- **Storyboard** é o padrão do projeto Kling. Planeje cerca de seis momentos por 15 s quando a ação comportar. Para 45 s, duas pranchas com nove momentos cada são uma opção. Indique leitura, ações e continuidade entre pranchas. A saída é animada, colorida, em tela cheia e sem grades.
-- **Abertura composta** quando o usuário pedir um quadro inicial único. Faça fichas coloridas, componha uma abertura única já em movimento e use só essa imagem no campo inicial. As fichas guiam a composição. Não anexe as pranchas nesse modo.
+- **Storyboard** somente quando pedido explicitamente. Planeje cerca de seis momentos por 15 s quando a ação comportar. Para 45 s, duas pranchas com nove momentos cada são uma opção. Indique leitura, ações e continuidade entre pranchas. A saída é animada, colorida, em tela cheia e sem grades.
+- **Abertura composta** é o padrão de toda luta, como no exemplo de Naruto. Faça fichas coloridas, componha uma abertura única já em movimento e use só essa imagem no campo inicial. As fichas guiam a composição. Não anexe as pranchas nesse modo.
 - **Texto puro** só em teste solicitado. Mantenha as fichas e a geografia no prompt.
 
-Mapeie arquivo, papel, posição e intervalo de cada referência. Mostre as imagens para revisão antes de gastar créditos de vídeo quando essa for a sequência combinada. Se faltarem referências essenciais, solicite-as. Só gere variações extras quando solicitadas.
+Mapeie arquivo, papel, posição e intervalo de cada referência. Na abertura composta, gere e mostre o primeiro quadro no formato final e aguarde aprovação explícita antes de enviar a luta. A aprovação do teste de personagens não aprova a composição. Se houver correções, mostre a nova versão. Se faltarem referências essenciais, solicite-as. Só gere variações extras quando solicitadas.
 
 ## 4. Dirija em inglês
 
@@ -69,9 +77,10 @@ Mostre o clipe e confira em movimento a abertura máxima, as aterrissagens e o r
 
 ### Abertura e luta completa
 
+Após o teste aprovado ou dispensado, siga o fluxo de Naruto. Gere a imagem da abertura antes do vídeo. Valide cenário, escala, distância, direção dos olhares, câmera e ação inicial. Salve a imagem aprovada e use exatamente esse arquivo como único Start Frame. Deixe End Frame e referências adicionais vazios. Nunca substitua o quadro pelos retratos, pelo clipe de teste ou por uma prancha. Se o modelo não aceitar Start Frame, informe antes de mudar o modo. Comece o prompt pela ação em curso na imagem. Restrinja o enquadramento inicial ao primeiro plano e varie os ângulos seguintes conforme a coreografia, preservando o eixo. Confira o anexo e a cotação antes do envio.
+
 Quando solicitado, faça em seguida um teste de abertura de 5 s com ameaça, reação, contato e consequência. Não envie a luta inteira antes da revisão combinada. Não duplique envios. Antes de tentar novamente consulte o estado do trabalho anterior. Diferencie cotação, cobrança, falha e estorno confirmado.
 
 Salve localmente roteiro, fichas, mapa, prompt literal enviado, parâmetros, cotação, versão, ID e resultado, sem credenciais. Informe o envio e aguarde o usuário em trabalhos demorados, salvo acompanhamento pedido ou edição dependente.
 
 Revise miniaturas e trechos críticos em movimento. Confira escala, cabelo, direção, peso, sincronismo, auras entre cortes, impactos e último segundo. Localize defeitos por tempo. Preserve o take aprovado e o original. Se houver acabamento local solicitado ou previsto no projeto, use Topaz para 1080p e interpolação por plano para 60 fps, protegendo cortes e impactos. Confira duração, áudio e artefatos. Entregue links, limitações e custos conhecidos. Não faça nova geração paga por conta própria.
-
