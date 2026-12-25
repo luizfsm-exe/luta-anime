@@ -7,6 +7,13 @@
 | ID | Técnicas e câmera | Material | Avaliação |
 | --- | --- | --- | --- |
 | lee-guy-pain-45s | Combate em grupo, ritmo, cortes | [Prompt de referência](lee-guy-vs-pain-45s.txt) | Exemplo de montagem, sem vídeo avaliado aqui |
+| Sasuke vs. Gojo | Trajetória baixa e olhar | [Vídeo](combates/sasuke-gojo.mp4) · [Análise](analises/sasuke-gojo.md) | Referência visual externa |
+| Gojo vs. Makima | Cor e antecipação | [Vídeo](combates/gojo-makima.mp4) · [Análise](analises/gojo-makima.md) | Referência visual externa |
+| Minato vs. Itachi | Vista superior e aproximação | [Vídeo](combates/minato-itachi.mp4) · [Análise](analises/minato-itachi.md) | Referência visual externa |
+| Shivam · confronto com correntes | Ataques simultâneos e contato | [Vídeo](combates/shivam-cgyynm.mp4) · [Análise](analises/shivam-cgyynm.md) | Referência visual externa |
+| azjPUS · investida e desvio | Velocidade e esquiva | [Vídeo](combates/azjpus.mp4) · [Análise](analises/azjpus.md) | Referência visual externa |
+
+Os cinco vídeos externos são cópias de estudo sem áudio. Os tempos das análises são aproximados. A classificação como referência visual não implica aprovação de prompt ou modelo.
 
 ## Como adicionar
 
