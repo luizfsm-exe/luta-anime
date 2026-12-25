@@ -1,0 +1,4 @@
+interface:
+  display_name: "Luta de anime"
+  short_description: "Planeje e dirija lutas de anime no Higgsfield e Kling"
+  default_prompt: "Use $luta-anime para criar uma luta. Pergunte o que falta e mostre as referências antes de gerar o vídeo."
