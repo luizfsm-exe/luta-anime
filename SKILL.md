@@ -55,7 +55,21 @@ Feche com restrições de identidade, figurino, anatomia, eixo, direção, cená
 
 Confira na plataforma modelo disponível, anexos e sua ordem, limite de texto, duração, aspecto, resolução, áudio e cotação atual. Prefira 480p Draft para testes se disponível. Uma cotação antiga não garante o preço atual. Respeite o limite autorizado. Se a autorização já cobre a etapa e o custo, prossiga sem repetir a pergunta. Se faltar autorização de gasto ou o valor ultrapassar o teto, pare antes do envio.
 
-Quando solicitado, faça primeiro um teste de 5 s com ameaça, reação, contato e consequência. Não envie a luta inteira antes da revisão combinada. Não duplique envios. Antes de tentar novamente consulte o estado do trabalho anterior. Diferencie cotação, cobrança, falha e estorno confirmado.
+### Teste padrão de personagens em movimento
+
+Após aprovar o visual, antes do teste de abertura ou da luta completa, gere um clipe separado de **3 segundos de polichinelos** com os personagens da luta. Use as referências aprovadas, o mesmo modelo e o mesmo traço previstos para a luta. Prepare o enquadramento de teste com todos de corpo inteiro, espaço lateral para os braços e folga acima das mãos. Se o elenco não couber com clareza, proponha grupos e cote o total antes de gerar. Se o modelo não aceitar 3 s, informe a menor duração disponível e o custo antes de mudar o plano.
+
+Substitua o campo entre colchetes pelas fichas visuais e posições de cada personagem. Use este prompt apenas no teste.
+
+```text
+3-second character motion test. [Cast, left-to-right positions, relative heights and approved visual traits.] One locked frontal wide shot, level camera, plain contrasting background, even light, visible ground shadows. Keep everyone fully visible from fingertips to soles, in separate lanes with no overlap. Start with feet together and arms down. Perform two synchronized jumping jacks in real time. Each cycle lasts 1.5 seconds. Bend knees, spring up, land feet apart as both arms arc overhead, then spring back to feet together with arms at the sides. Show weight on landing, natural hair and cloth follow-through. Preserve each face, hair color, proportions, costume and accessories throughout. No cuts, zoom, powers, combat, text, extra limbs or duplicated characters.
+```
+
+Mostre o clipe e confira em movimento a abertura máxima, as aterrissagens e o retorno à posição inicial. Verifique rosto, cabelo, mãos, pés, roupas, escala e troca de identidade entre personagens. Aponte falhas por personagem e tempo. Aguarde a aprovação do teste antes de avançar, salvo dispensa explícita. Não repita um teste já aprovado para o mesmo elenco e visual. Mantenha o clipe fora da montagem, da duração e das referências de movimento da luta.
+
+### Abertura e luta completa
+
+Quando solicitado, faça em seguida um teste de abertura de 5 s com ameaça, reação, contato e consequência. Não envie a luta inteira antes da revisão combinada. Não duplique envios. Antes de tentar novamente consulte o estado do trabalho anterior. Diferencie cotação, cobrança, falha e estorno confirmado.
 
 Salve localmente roteiro, fichas, mapa, prompt literal enviado, parâmetros, cotação, versão, ID e resultado, sem credenciais. Informe o envio e aguarde o usuário em trabalhos demorados, salvo acompanhamento pedido ou edição dependente.
 
