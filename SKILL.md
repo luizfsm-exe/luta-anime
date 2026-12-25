@@ -23,9 +23,24 @@ Leia o contexto e as imagens primeiro. Pergunte apenas o que ainda muda a direç
 - Quais poderes, transformações e limites entram? Alguma técnica ou combinação obrigatória?
 - Como você imagina a luta? O que cada lado tenta conseguir, quem começa, quem salva quem e como termina?
 - Onde acontece e qual o clima visual? Tem referência de traço, ângulo, velocidade ou impacto?
-- Qual duração, formato, idioma das falas e orçamento? Quer só o prompt, ver as imagens ou testar a abertura?
+- Qual duração, formato e orçamento? Quer só o prompt, ver as imagens ou testar a abertura?
+- Quer escrever as falas, receber sugestões ou deixar a luta sem diálogo? Em qual idioma?
 
 Se o usuário delegar o final, proponha uma virada que decorra das habilidades. Para forças equilibradas, prefira um corte durante o contra-ataque. Se falta só uma preferência estética, adote uma escolha coerente e sinalize. Preserve correções mais recentes e versões aprovadas.
+
+### Falas opcionais
+
+Na conversa inicial, ofereça a escolha acima se ela ainda estiver em aberto. Aceite falas em texto livre, inclusive chamadas de técnicas. Aproveite o que já foi definido. Se o usuário preferir seguir sem escolher, mantenha a luta sem diálogo.
+
+Para cada fala, registre personagem, texto exato, idioma, intenção e momento da ação. O usuário pode indicar o segundo ou apenas o gesto. Complete a marcação no roteiro. Se pedir sugestões, escreva frases curtas coerentes com a personalidade e mostre-as junto da coreografia. Preserve as frases fornecidas sem traduzir ou encurtar por conta própria. Se não couberem, proponha um ajuste antes de alterar o texto.
+
+No prompt em inglês, insira cada fala entre aspas no plano correspondente. Reserve tempo para respiração e sincronize os lábios quando a boca estiver visível. Evite sobrepor a voz ao impacto principal. Exemplo de direção em inglês com fala em português brasileiro:
+
+```text
+[3.10–4.00] Neji, in Brazilian Portuguese, low and confident, says "Já te vi." His lips match the words. He finishes before the next palm strike.
+```
+
+Antes do envio, confira a duração, o suporte a voz e o idioma. Remova instruções conflitantes como “no dialogue” quando houver falas. Só inclua legendas se pedidas. Se a plataforma não oferecer a voz solicitada, avise e preserve as marcações para dublagem. Na revisão, confira palavras, personagem, idioma e sincronismo.
 
 ## 2. Prepare antes de desenhar
 
